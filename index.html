@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Central Operacional Freela — Gestão de Clientes, Prazos e Caixa no Notion</title>
   <meta name="description" content="Organize clientes, propostas, entregas e recebíveis em um único painel no Notion. Configurável em 10 minutos no plano gratuito." />
+  <!-- Meta Pixel: cole o ID do conjunto de dados entre as aspas para ativar (PageView + ViewContent).
+       O mesmo ID vai nos 3 produtos da Kiwify (InitiateCheckout + Purchase) com a API de Conversões. -->
+  <script>
+    const META_PIXEL_ID = "";
+    if (META_PIXEL_ID) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', META_PIXEL_ID);
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent', {content_name: 'Central Operacional Freela', value: 47.00, currency: 'BRL'});
+    }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,7 +74,7 @@
       <!-- Coluna Esquerda: Copy Editorial -->
       <div class="lg:col-span-6">
         <p class="text-xs font-semibold uppercase tracking-[0.14em] text-terracotta mb-4">
-          Template Oficial para Notion • Plano Gratuito
+          Template pronto para Notion • Funciona no plano gratuito
         </p>
         <h1 class="font-serif text-4xl sm:text-5xl lg:text-[56px] text-ink leading-[1.06] tracking-tight mb-6">
           Saia do improviso no WhatsApp e gerencie sua operação solo como uma <span class="italic text-terracotta">agência enxuta.</span>
@@ -69,7 +84,7 @@
         </p>
 
         <div class="flex flex-col sm:flex-row sm:items-center gap-4">
-          <a href="https://pay.kiwify.com.br/COLE_SEU_LINK_AQUI" class="checkout-btn inline-flex items-center justify-center gap-2.5 bg-terracotta hover:bg-terracotta-dark text-white font-semibold text-sm sm:text-base px-7 py-4 rounded-lg transition">
+          <a href="https://pay.kiwify.com.br/gl0y4so" class="checkout-btn inline-flex items-center justify-center gap-2.5 bg-terracotta hover:bg-terracotta-dark text-white font-semibold text-sm sm:text-base px-7 py-4 rounded-lg transition">
             <span>Acessar Central Operacional — R$ 47</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -247,7 +262,7 @@
             <span class="text-[10px] font-bold uppercase tracking-wider bg-terracotta text-white px-2 py-0.5 rounded">Diferencial</span>
           </div>
           <h3 class="font-bold text-base text-ink mb-2">Portal do Cliente Compartilhável</h3>
-          <p class="text-sm text-muted leading-relaxed">Duplique uma página limpa com cronograma, links de aprovação e dados de pagamento e envie a URL para o cliente. Postura imediata de estúdio.</p>
+          <p class="text-sm text-muted leading-relaxed">Duplique uma página limpa com cronograma, links de aprovação e próximos passos, e envie a URL para o cliente. Postura imediata de estúdio.</p>
         </div>
 
         <div class="bg-white border border-line rounded-xl p-6">
@@ -268,7 +283,7 @@
           <h2 class="font-serif text-3xl text-ink mt-1">Central Operacional Freela</h2>
         </div>
         <div class="text-right">
-          <span class="text-xs text-muted line-through block">R$ 97,00</span>
+          <span class="text-xs text-muted block">pagamento único</span>
           <span class="text-3xl font-bold text-ink">R$ 47</span>
         </div>
       </div>
@@ -296,7 +311,7 @@
         </li>
       </ul>
 
-      <a href="https://pay.kiwify.com.br/COLE_SEU_LINK_AQUI" class="checkout-btn block w-full text-center bg-terracotta hover:bg-terracotta-dark text-white font-semibold text-base py-4 px-6 rounded-lg transition">
+      <a href="https://pay.kiwify.com.br/gl0y4so" class="checkout-btn block w-full text-center bg-terracotta hover:bg-terracotta-dark text-white font-semibold text-base py-4 px-6 rounded-lg transition">
         Duplicar para meu Notion agora — R$ 47,00
       </a>
 
@@ -345,7 +360,31 @@
             Como recebo o link após a compra?
             <span class="text-terracotta font-normal text-xl leading-none">+</span>
           </summary>
-          <p class="text-muted text-sm mt-3 leading-relaxed">Imediatamente após a confirmação do pagamento, a Kiwify envia para o seu e-mail o acesso à área de membros com o link oficial de duplicação.</p>
+          <p class="text-muted text-sm mt-3 leading-relaxed">Imediatamente após a confirmação do pagamento, a Kiwify envia para o seu e-mail o acesso à área de membros com o link de duplicação.</p>
+        </details>
+
+        <details class="py-5 group">
+          <summary class="font-semibold text-sm sm:text-base text-ink cursor-pointer list-none flex justify-between items-center">
+            Já uso Trello ou planilha. Preciso migrar tudo de uma vez?
+            <span class="text-terracotta font-normal text-xl leading-none">+</span>
+          </summary>
+          <p class="text-muted text-sm mt-3 leading-relaxed">Não. O guia de setup orienta cadastrar primeiro só os clientes e prazos ativos da semana. O histórico antigo pode ficar onde está; em poucos dias a Central vira sua tela principal e a planilha, arquivo morto.</p>
+        </details>
+
+        <details class="py-5 group">
+          <summary class="font-semibold text-sm sm:text-base text-ink cursor-pointer list-none flex justify-between items-center">
+            Funciona no celular?
+            <span class="text-terracotta font-normal text-xl leading-none">+</span>
+          </summary>
+          <p class="text-muted text-sm mt-3 leading-relaxed">Sim, pelo app gratuito do Notion (iOS e Android). O Radar Diário e o CRM foram desenhados para consulta rápida no celular; o setup inicial é mais confortável no computador.</p>
+        </details>
+
+        <details class="py-5 group">
+          <summary class="font-semibold text-sm sm:text-base text-ink cursor-pointer list-none flex justify-between items-center">
+            O Portal do Cliente é privado?
+            <span class="text-terracotta font-normal text-xl leading-none">+</span>
+          </summary>
+          <p class="text-muted text-sm mt-3 leading-relaxed">Cada portal é uma página separada, com link próprio para cada cliente. Como qualquer link compartilhável, quem tiver a URL consegue abrir — por isso o guia orienta colocar no portal apenas status, cronograma e links de aprovação, sem dados sensíveis ou valores de outros clientes.</p>
         </details>
       </div>
     </div>
@@ -363,8 +402,18 @@
     // COLE O LINK DO CHECKOUT DO PRODUTO 1 (R$ 47,00) DA KIWIFY ABAIXO:
     const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/gl0y4so";
 
+    // Propaga UTMs e parâmetros de rastreamento da landing para o checkout,
+    // para a origem da venda aparecer no painel da Kiwify.
+    const checkoutUrl = new URL(KIWIFY_CHECKOUT_URL);
+    const trackingParams = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","src","sck","s1","s2","s3"];
+    const pageParams = new URLSearchParams(window.location.search);
+    trackingParams.forEach(param => {
+      const value = pageParams.get(param);
+      if (value) checkoutUrl.searchParams.set(param, value);
+    });
+
     document.querySelectorAll(".checkout-btn").forEach(btn => {
-      btn.setAttribute("href", KIWIFY_CHECKOUT_URL);
+      btn.setAttribute("href", checkoutUrl.toString());
     });
   </script>
 </body>

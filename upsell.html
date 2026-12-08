@@ -3,7 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>Pedido Confirmado — Etapa Final de Configuração</title>
+  <!-- Meta Pixel: cole o mesmo ID da página de vendas para ativar (PageView + ViewContent do upsell). -->
+  <script>
+    const META_PIXEL_ID = "";
+    if (META_PIXEL_ID) {
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', META_PIXEL_ID);
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent', {content_name: 'Kit 5 Automações Make (Upsell)', value: 97.00, currency: 'BRL'});
+    }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,20 +78,20 @@
     <!-- Headline Editorial -->
     <div class="mb-10">
       <p class="text-xs font-semibold uppercase tracking-[0.14em] text-terracotta mb-3">
-        Complemento Plug-and-Play • Plano Gratuito do Make
+        Complemento Plug-and-Play • Automações no Make
       </p>
       <h1 class="font-serif text-3xl sm:text-5xl text-ink leading-[1.08] mb-5">
         Quer colocar a entrada de leads, follow-ups e lançamentos financeiros no <span class="italic text-terracotta">piloto automático?</span>
       </h1>
       <p class="text-base sm:text-lg text-muted leading-relaxed">
-        Você já tem a estrutura visual no Notion. Com o <strong class="text-ink font-semibold">Kit de 5 Automações Prontas (Make)</strong>, você importa os fluxos com 1 clique e elimina o trabalho manual de alimentar o painel todos os dias.
+        Você já tem a estrutura visual no Notion. Com o <strong class="text-ink font-semibold">Kit de 5 Automações Prontas (Make)</strong>, você importa os fluxos prontos e reduz o trabalho manual de alimentar o painel todos os dias.
       </p>
     </div>
 
     <!-- Lista Editorial dos 5 Fluxos -->
     <div class="bg-white border border-line rounded-xl divide-y divide-line mb-10">
       <div class="p-5 sm:px-6 bg-cream/60">
-        <h2 class="font-semibold text-sm text-ink">Os 5 cenários prontos incluídos no pacote (.json + guia de 5 min):</h2>
+        <h2 class="font-semibold text-sm text-ink">Os 5 cenários prontos incluídos no pacote (.json + guia passo a passo de ativação):</h2>
       </div>
 
       <div class="p-5 sm:px-6 flex gap-4 items-start">
@@ -125,8 +140,10 @@
       <span class="text-xs font-semibold uppercase tracking-wider text-terracotta block mb-2">
         Oferta única de pós-compra
       </span>
+      <p class="text-3xl font-bold text-ink mb-1">R$ 97,00</p>
+      <p class="text-xs text-muted mb-4">pagamento único • adicionado ao mesmo pedido</p>
       <p class="text-sm text-muted max-w-lg mx-auto mb-6">
-        Roda 100% no <strong class="text-ink">plano gratuito do Make</strong> (1.000 operações/mês). Basta importar os arquivos e conectar suas contas.
+        No <strong class="text-ink">plano gratuito do Make</strong> (1.000 créditos/mês) você mantém <strong class="text-ink">até 2 cenários ativos por vez</strong> — o guia mostra como escolher os 2 mais importantes para a sua rotina. Para rodar os 5 ao mesmo tempo, basta o plano pago do Make. Importe os arquivos, conecte suas contas e ative em cerca de 15 minutos.
       </p>
 
       <div id="kiwify-upsell-container" class="my-4 flex flex-col items-center justify-center">
@@ -139,6 +156,14 @@
 
       <p class="text-xs text-muted mt-6 pt-5 border-t border-line">
         Adição em 1 clique no mesmo pedido • Garantia incondicional de 7 dias
+      </p>
+      <p class="text-sm mt-4">
+        <a href="https://dashboard.kiwify.com.br/courses" class="font-semibold text-terracotta hover:text-terracotta-dark underline underline-offset-4">
+          Não quer agora? Acessar minha área de membros →
+        </a>
+      </p>
+      <p class="text-xs text-muted mt-2">
+        O acesso à Central Operacional Freela também foi enviado para o seu e-mail.
       </p>
     </div>
 
